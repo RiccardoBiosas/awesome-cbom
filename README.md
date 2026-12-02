@@ -37,7 +37,8 @@ The data formats and standards that define how a CBOM is structured and exchange
 
 ## Open Source CBOM and Cryptographic Discovery Tools
 
-Open-source tools for discovering cryptographic assets and generating CBOMs from code, binaries, and infrastructure.
+Open-source tools for discovering, generating, and visualizing cryptographic bills of materials.
+
 
 - [cbom-tools](https://github.com/LennonHaha/fibemate-tools/tree/main/cbom-tools) - CBOM scanner and diff CLI for Node.js projects. Generates CycloneDX 1.6 CBOM; detects algorithm changes between releases.
 - [PlySec](https://github.com/bloriner/plysec) - Local CBOM and crypto-agility scanner that inventories cryptography in a repository, scores migration readiness, and exports a CycloneDX CBOM.
