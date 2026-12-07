@@ -63,6 +63,8 @@ Vendor platforms offering cryptographic discovery, CBOM generation, and managed 
 
 *(Vendor entries are listed for completeness - inclusion is not an endorsement. Submit additions via PR.)*
 
+- [Q-Day Ledger](https://jdawgsindustries.com/q-day-ledger.html) - Locally run scanner that inventories cryptography in source code, certificates, firmware, and libraries, emits a CycloneDX 1.6 CBOM, and writes a mandate-mapped post-quantum migration plan. Published proof run (hits and misses): https://jdawgsindustries.com/q-day-ledger-proof.html
+
 ## Community and Working Groups
 
 ## Support the Project
