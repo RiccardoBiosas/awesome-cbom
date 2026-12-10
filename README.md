@@ -45,6 +45,8 @@ Open-source tools for discovering, generating, and visualizing cryptographic bil
 
 Tooling for discovering quantum-vulnerable cryptography and testing the migration to post-quantum algorithms.
 
+- [ml-dsa-4kb-cookie-crash](https://github.com/Ciphermap-io/ml-dsa-4kb-cookie-crash) - Zero-dependency Go reproducer demonstrating NIST FIPS 204 ML-DSA-65/87 JWTs exceeding RFC 6265's 4KB cookie cap, NGINX HTTP 431 header buffers, and legacy SQL VARCHAR column limits.
+
 
 ## Crypto-Agility Frameworks and Resources
 
@@ -62,6 +64,8 @@ The regulatory forcing functions driving CBOM and PQC adoption.
 Vendor platforms offering cryptographic discovery, CBOM generation, and managed PQC migration.
 
 *(Vendor entries are listed for completeness - inclusion is not an endorsement. Submit additions via PR.)*
+
+- [CipherMap](https://www.ciphermap.io/pqc-code-scanner) - Offline zero-egress static CLI generating signed CycloneDX 1.7 (ECMA-424) and 1.6 CBOMs across 12 languages, `.jar`/`.whl`/`.dll` archives, and `.p12`/`.jks` keystores, with a zero-upload in-browser [CBOM & `.pqc.sig` verifier](https://www.ciphermap.io/verify) and [5,818-domain 2027 TLS/PQC benchmark](https://www.ciphermap.io/benchmarks).
 
 ## Community and Working Groups
 
