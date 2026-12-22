@@ -40,6 +40,7 @@ The data formats and standards that define how a CBOM is structured and exchange
 Open-source tools for discovering, generating, and visualizing cryptographic bills of materials.
 
 - [cbom-tools](https://github.com/LennonHaha/fibemate-tools/tree/main/cbom-tools) - CBOM scanner and diff CLI for Node.js projects. Generates CycloneDX 1.6 CBOM; detects algorithm changes between releases.
+- [CipherHorizon](https://github.com/offsetsecurity/cipherhorizon) - Self-hosted scanner for TLS endpoints, SSH servers, and Windows and Linux machines. Rates post-quantum readiness and merges scans, machine inventories and imported CBOMs into one CycloneDX 1.7 or 1.6 CBOM.
 
 ## Post-Quantum Cryptography (PQC) Migration Tools
 
