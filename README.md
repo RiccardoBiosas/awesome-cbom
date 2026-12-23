@@ -63,6 +63,8 @@ Vendor platforms offering cryptographic discovery, CBOM generation, and managed 
 
 *(Vendor entries are listed for completeness - inclusion is not an endorsement. Submit additions via PR.)*
 
+- [trstctl](https://github.com/ctlplne/trstctl) - Self-hosted cryptographic inventory for TLS endpoints and host configuration files, with CycloneDX 1.6 and 1.7 CBOM export.
+
 ## Community and Working Groups
 
 ## Support the Project
